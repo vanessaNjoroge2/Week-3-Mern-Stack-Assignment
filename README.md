@@ -74,7 +74,7 @@ week3-assignment/
 ├─ package.json
 └─ tailwind.config.js
 
-🎨 Design
+Design
 
 Modern card-based layout for content sections.
 
