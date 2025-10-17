@@ -59,6 +59,7 @@ Open your browser
 The app should now be running at http://localhost:5173
 
 📂 Project Structure
+
 week3-assignment/
 ├─ src/
 │  ├─ components/
@@ -76,6 +77,7 @@ week3-assignment/
 │  └─ main.jsx
 ├─ package.json
 └─ tailwind.config.js
+
 
 🎨 Design
 
